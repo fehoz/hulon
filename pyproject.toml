@@ -1,0 +1,4 @@
+[project]
+name = "hulon"
+version = "0.1.0"
+description = "hulon: compact csv utility for null census (python)"
